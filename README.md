@@ -88,6 +88,5 @@ These metrics helped measure how well the models performed on unseen test data.
 - **Programming Language:** Python  
 - **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, XGBoost  
 - **Environment:** Jupyter Notebook / VS Code  
-- **Deployment (Optional):** Flask API  
 
 ---
